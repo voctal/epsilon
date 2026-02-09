@@ -12,7 +12,6 @@
 # About
 
 Epsilon is a full-featured web crawler and indexer with a PostgreSQL database and a documented API to interact with the data.
-It was made for the [Epsilon Search Engine](https://epsilon.sodiumlabs.xyz).
 
 ---
 
@@ -92,7 +91,7 @@ curl https://sh.rustup.rs -sSf | sh
 
 # Support
 
-If you like the project, please help us at https://patreon.com/sodiumlabs.
+If you like the project, please add a star to the repository, thanks!
 You can also join our Discord at https://discord.gg/8PDXWSHH7k.
 
 See our other projects at https://sodiumlabs.xyz.
