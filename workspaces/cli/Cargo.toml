@@ -2,7 +2,7 @@
 name = "cli"
 version = "1.0.0"
 description = "The Epsilon CLI"
-authors = ["sodiumlabs"]
+authors = ["voctal"]
 edition = "2021"
 license = "Apache-2.0"
 

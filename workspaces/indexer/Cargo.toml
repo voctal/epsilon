@@ -2,7 +2,7 @@
 name = "indexer"
 version = "1.0.0"
 description = "The pages indexer"
-authors = ["sodiumlabs"]
+authors = ["voctal"]
 edition = "2021"
 license = "Apache-2.0"
 

@@ -2,7 +2,7 @@
 name = "monitor"
 version = "1.0.1"
 description = "The analytics and statistics monitor"
-authors = ["sodiumlabs"]
+authors = ["voctal"]
 edition = "2021"
 license = "Apache-2.0"
 

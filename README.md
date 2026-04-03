@@ -3,7 +3,7 @@
     <h1>Epsilon</h1>
     <p>
         <a href="https://discord.gg/8PDXWSHH7k"><img src="https://img.shields.io/discord/1336303640725553213?color=5865F2&logo=discord&logoColor=white" alt="Discord server" /></a>
-        <a href="https://github.com/sodium-labs/epsilon/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/sodium-labs/epsilon?logo=github&logoColor=ffffff" /></a>
+        <a href="https://github.com/voctal/epsilon/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/voctal/epsilon?logo=github&logoColor=ffffff" /></a>
     </p>
 </div>
 
@@ -92,6 +92,6 @@ curl https://sh.rustup.rs -sSf | sh
 # Support
 
 If you like the project, please add a star to the repository, thanks!
-You can also join our Discord at https://discord.gg/8PDXWSHH7k.
+You can also join our Discord at https://voctal.dev/discord.
 
-See our other projects at https://sodiumlabs.xyz.
+See our other projects at https://voctal.dev.

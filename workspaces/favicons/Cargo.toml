@@ -2,7 +2,7 @@
 name = "favicons"
 version = "1.0.0"
 description = "The favicons manager"
-authors = ["sodiumlabs"]
+authors = ["voctal"]
 edition = "2021"
 license = "Apache-2.0"
 
